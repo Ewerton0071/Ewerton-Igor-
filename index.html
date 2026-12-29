@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Simples</title>
+    <style>
+        /* Centraliza tudo na tela com um fundo escuro */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #121214;
+            font-family: Arial, sans-serif;
+            color: #e1e1e6;
+        }
+
+        /* Estilo do cartão */
+        .card {
+            background-color: #202024;
+            padding: 32px;
+            border-radius: 16px;
+            text-align: center;
+            width: 300px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        /* O segredo da imagem redonda */
+        .foto-perfil {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;      /* Transforma o quadrado em círculo */
+            object-fit: cover;       /* Evita que a imagem fique esticada/achatada */
+            border: 3px solid #8257e5;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            margin: 0 0 8px 0;
+            font-size: 22px;
+        }
+
+        p {
+            margin: 0 0 24px 0;
+            color: #a8a8b3;
+            font-size: 14px;
+        }
+
+        /* Botão simples */
+        .botao {
+            display: inline-block;
+            background-color: #8257e5;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .botao:hover {
+            background-color: #996dff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Substitua o link abaixo pelo caminho da sua imagem -->
+        <img src="https://picsum.photos/300" alt="Foto de Perfil" class="foto-perfil">
+        
+        <h2>Seu Nome</h2>
+        <p>Desenvolvedor e criador de projetos.</p>
+        
+        <a href="#" class="botao">Entrar em Contato</a>
+    </div>
+
+</body>
+</html>
